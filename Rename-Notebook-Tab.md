@@ -174,3 +174,14 @@ If you ever regret the changes you just made this button will undo the last rena
 This button resets all the renaming groups to their defaults (like using all the "R" buttons in each group). Won't reset the "Filter File View".
 ## Command
 This will directly apply the selected command to the selected items. You won't be able to preview the changes, although you will be able to undo the last command rename (but if you are applying a series of commands you will only be able to apply the last one that took effect).
+
+# Advanced Renaming
+If you have the libraries necessary for the metadata editing you can also use the metadata to dynamically rename the files.  
+By adding "{tagname}" to the name that will be substituted with the value that item has for that tag.  
+This can be used in any field in the "Rename Notebook Tab" as long as it ends with the "{tagname}" in the final name.
+
+For example you could select "Name (2)" to have "Name" "Fixed" and the value of that be "{tracknumber} - {title}", and that would pull the values from each item.
+
+You could use it as a separator in any of the appropriate fields, add it, replace with (both normally and in regular expressions), or even use it as an extension if you so desire.
+
+A limitation is that you can't use it as a value to remove part of the name.
