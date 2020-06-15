@@ -1,1 +1,1 @@
-**Batch-Pynamer wiki. For Python3. Author: Alejandro Roldán**
+**Batch-Pynamer wiki. Author: Alejandro Roldán**
