@@ -13,7 +13,7 @@ Right clicking over an item will copy that item's full path to the clipboard, fr
 This panel gets refreshed each time you select a directory in the left panel, so if some changes have happened in the active directory outside this application (like if a new file has been created for example) you will be able to show them by just clicking again in the folder.
 
 ## Directory Text Field
-You will also see an R button, this button will refresh the "Directory Browser" view; and next to it you'll see a text entry that shows the active directory path, in this entry you will be able to type a path and once you hit enter the right panel will show that directory, this way you don't need to find the directory that you want to work in.
+At the top you will see an "R" button, this button will refresh the "Directory Browser" view; and next to it you'll see a text entry that shows the active directory path, in this entry you will be able to type a path and once you hit enter the right panel will show that directory, this way you don't need to find the directory that you want to work in.
 
 ## Filter File View
 This group has it own "R" Reset button.
