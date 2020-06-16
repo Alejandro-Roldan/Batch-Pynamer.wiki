@@ -29,7 +29,7 @@ This group has it own "R" Reset button.
 
 With this options you will be able to filter the "File View" by several options:
 * **Mask**: a text field where you can write a regular expression. Will only show the items that fulfill it
-* **Ext(s)**: a text field where you can write a list of extension that you want to show. The extension sritten without a dot and separated by commas or semicolons with or without spaces (e.g: "mp3, mp4,png;jpg;mkv")
+* **Ext(s)**: a text field where you can write a list of extension that you want to show. The extension sritten without a dot and separated by commas or semicolons with or without spaces (e.g: "mp3, mp4,png; jpg;mkv")
 * **Folders**: when checked will show directories
 * **Files**: when checked will show files
 * **Hidden**: when checked will show hidden files and directories. This option also affects the "Directory Browser" and will refresh it. When using recursiveness with this option checked it will look inside the hidden directories, otherwise it won't.
