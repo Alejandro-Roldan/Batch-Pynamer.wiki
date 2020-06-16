@@ -4,6 +4,12 @@ This notebook tab will only be active if you have installed the optional depende
 
 With this you can edit the metadata of flacs, mp3s and mp4s.  
 In this notebook tab you will see a metadata entries list, to the right of it an image display and, to the left of that, buttons to apply the changes.
+### Page Contents
+* [Metadata Entries List](#Metadata-Entries-List)
+* [Image Display](#Image-Display)
+* [Buttons](#Buttons)
+
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Metadata_Tab.png|alt=BatchPynamer-Metadata_Tab.png]]
 
 ## Metadata Entries List
 A list showing the metadata values that the selected items have. This list will show at the same time all the metadata of all the selected items.  
