@@ -5,9 +5,7 @@ At the very top of the program we find the menu bar were you can find the key bi
     * [Selection](#Selection)
     * [Commands](#Commands)
     * [About](#About)
-* [Files Browser](#Files-Browser)
-* [Directory Text Field](#Directory-Text-Field)
-* [Filter File View](#Filter-File-View)
+* [Info Bar](#Info-Bar)
 
 # Menu Bar, Key Bindings and Commands
 [[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Menu_Bar.png|alt=BatchPynamer-Menu_Bar.png]]
