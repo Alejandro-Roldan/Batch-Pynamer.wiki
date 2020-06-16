@@ -1,7 +1,7 @@
 At the very top of the program we find the menu bar were you can find the key bindings for the program, and at the very opposite side, the very bottom, an info bar.
 
 # Menu Bar, Key Bindings and Commands
-It has 4 different menus with options and their respective key binds.
+It has four different menus with options and their respective key binds.
 ## File
 In this menu you can find the actions related to the files
 ### Rename Actions
