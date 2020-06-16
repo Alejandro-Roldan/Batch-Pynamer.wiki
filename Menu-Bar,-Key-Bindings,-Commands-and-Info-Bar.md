@@ -8,7 +8,7 @@ In this menu you can find the actions related to the files
 * **Rename**: _Ctrl+R_ acts like the "Rename" button in the "Rename Notebook Tab"
 * **Undo Rename**: _Ctrl+Z_ acts like the "Undo" button in the "Rename Notebook Tab"
 * **Reset Entry Fields**: _Ctrl+T_ acts like the "Reset" button in the "Rename Notebook Tab"
-* **Activate Renaming from Bottom to Top**: this is a check option. When you hit "Rename" it will do so starting from the bottom of the list to the top. Useful if one of the renamings otherwise would rename a file to something that is already used by a file after it.
+* **Activate Renaming from Bottom to Top**: this is a check option. When you hit "Rename" it will do so starting from the bottom of the list to the top. Useful if one of the renamings otherwise would rename a file to something that is already used by a file after it. This option does nothing when using recursiveness since we already have to rename bottom to top otherwise we would rename a folder before it's contents
 ### Metadata Actions
 * **Apply Metadata Changes**: acts like the "Apply Meta" button in the "Metadata Notebook Tab"
 * **Apply Image Metadata Changes**: acts like the  "Apply Img" button in the "Metadata Notebook Tab"
@@ -29,7 +29,7 @@ Before listing the options inside this menu we will talk about how the commands 
 
 You can also directly apply a command to the selected items without needing to load it into the fields or lose the configuration that you have at the time. This has the disadvantage that you can't preview how the name will end before applying.
 
-When creating a command apart from all the rename options you can also add a "Previous Step". With this you can create chains of commands if for whatever reason you can't get the result you want in just one go (you need to use some options that are executed later before). So when you directly apply the command it will then continue with the next one if it has one to do.
+When creating a command apart from all the rename options you can also add a "Previous Step". With this you can create chains of commands if for whatever reason you can't get the result you want in just one go (you need to use some options that are executed later before). So when you directly apply the command it will then continue with the next one in the chain if it has one to do.
 
 The commands are saved in a text file in "\~/.config/batchpyname/commands.conf" in linux, "\~/AppData/Roaming/batchpynamer/command.conf" in windows and "\~/Library/Preferences/batchpynamer/commands.conf" in mac.  
 This text file can be edited manually if you so desire.
