@@ -1,4 +1,11 @@
 In the browsing files you will see two different panels that show directories and files. You will also see on top of that a text field. An at the bottom, when in the "Rename Notebook Tab", you can see a "Filter File View".
+### Page Contents
+* [Directory Browser](#Directory-Browser)
+* [Files Browser](#Files-Browser)
+* [Directory Text Field](#Directory-Text-Field)
+* [Filter File View](#Filter-File-View)
+
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Browsers.png|alt=BatchPynamer-Browsers.png]]
 
 ## Directory Browser
 In the left one you can see a tree view of the selected original folder (which defaults to the user folder or when calling the program from the terminal can be given a path to the folder to use) from where you can open and close the children folders and navigate the filesystem. This panel only shows directories and doesn't show symbolic links.
@@ -16,6 +23,8 @@ This panel gets refreshed each time you select a directory in the left panel, so
 At the top you will see an "R" button, this button will refresh the "Directory Browser" view; and next to it you'll see a text entry that shows the active directory path, in this entry you will be able to type a path and once you hit enter the right panel will show that directory, this way you don't need to find the directory that you want to work in.
 
 ## Filter File View
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Filter_File_View.png|alt=BatchPynamer-Filter_File_View.png]]
+
 This group has it own "R" Reset button.
 
 With this options you will be able to filter the "File View" by several options:
