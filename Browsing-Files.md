@@ -25,6 +25,6 @@ With this options you will be able to filter the "File View" by several options:
 * **Files**: when checked will show files
 * **Hidden**: when checked will show hidden files and directories. This option also affects the "Directory Browser" and will refresh it. When using recursiveness with this option checked it will look inside the hidden directories, otherwise it won't.
 * **Reverse**: when checked will show the items in reverse alphabetical order
-* **Recursive Levels**: how many levels of recursiveness to use. -1 means all. When using recursiveness the item will be ordered alphabetically by their full path, so a folder will be followed by it's contents.
+* **Recursive Levels**: how many levels of recursiveness to use. -1 means all. This may take a while, so use with caution. When using recursiveness the item will be ordered alphabetically by their full path, so a folder will be followed by it's contents.
 * **Files before Dirs**: only applicable when not using recursiveness. When checked will show the files before the directories, rather than the opposite which is the default
 * **Name Lenght** with **min** and **max**: minimum filename length and maximum file length to show
