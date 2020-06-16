@@ -1,6 +1,16 @@
 At the very top of the program we find the menu bar were you can find the key bindings for the program, and at the very opposite side, the very bottom, an info bar.
+### Page Contents
+* [Menu Bar, Key Bindings and Commands](#Menu-Bar,-Key-Bindings-and-Commands)
+    * [File](#File)
+    * [Selection](#Selection)
+    * [Commands](#Commands)
+    * [About](#About)
+* [Files Browser](#Files-Browser)
+* [Directory Text Field](#Directory-Text-Field)
+* [Filter File View](#Filter-File-View)
 
 # Menu Bar, Key Bindings and Commands
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Menu_Bar.png|alt=BatchPynamer-Menu_Bar.png]]
 It has four different menus with options and their respective key binds.
 ## File
 In this menu you can find the actions related to the files
@@ -46,6 +56,7 @@ This text file can be edited manually if you so desire.
 Opens your default explorer and takes you to [The Git Hub page of this application](https://github.com/Alejandro-Roldan/Batch-Pynamer)
 
 # Info Bar
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Info_Bar.png|alt=BatchPynamer-Info_Bar.png]]
 At the bottom of the application you can see two bars. This bars are for showing information.
 * **Items Bar**: this bar shows the number of items in the "File View" and next to it, between parenthesis, the number of selected items
 * **Last Action Bar**: this bar show information regarding warnings, errors and the last executed action
