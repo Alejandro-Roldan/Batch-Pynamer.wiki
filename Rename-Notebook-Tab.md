@@ -7,6 +7,23 @@ Also **the changes will be made to the name in a specific order**, always the sa
 Every group has a "R" button inside of it. This button resets the whole group to the default empty values.
 
 All the changes to the filename done by the options DO NOT affect the extension (or if the item doesn't have an extension but has a dot in the name it won't affect whatever is after the last dot). Only the "Extension" group affects the extension.
+### Page Contents
+* [Renaming Groups](#Renaming-Groups)
+    * [Renaming From File (0)](#Rename-From-File-(0))
+    * [Regular Expressions (1)](#Regular-Expressions-(1))
+    * [Name (2)](#Name-(2))
+    * [Replace (3)](#Replace-(3))
+    * [Case (4)](#Case-(4))
+    * [Remove (5)](#Remove-(5))
+    * [Move Parts (6)](#Move-Parts-(6))
+    * [Add (7)](#Add-(7))
+    * [Append Folder Name (8)](#Append-Folder-Name-(8))
+    * [Numbering (9)](#Numbering-(9))
+    * [Extension (4)](#Extension-(10))
+* [Renaming Buttons](#Renaming-Buttons)
+* [Rename Using Metadata](#Rename-Using-Metadata)
+
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Rename_Tab.png|alt=BatchPynamer-Rename_Tab.png]]
 # Renaming Groups
 ## Rename From File (0)
 This group will change the names of the files to follow a list given from a file. The program will read the file and asing each item a line in order.
@@ -175,7 +192,7 @@ This button resets all the renaming groups to their defaults (like using all the
 ## Command
 This will directly apply the selected command to the selected items. You won't be able to preview the changes, although you will be able to undo the last command rename (but if you are applying a series of commands you will only be able to apply the last one that took effect).
 
-# Advanced Renaming
+# Rename Using Metadata
 If you have the libraries necessary for the metadata editing you can also use the metadata to dynamically rename the files.  
 By adding "{tagname}" to the name that will be substituted with the value that item has for that tag.  
 This can be used in any field in the "Rename Notebook Tab" as long as it ends with the "{tagname}" in the final name.
