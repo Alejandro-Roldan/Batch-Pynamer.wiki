@@ -21,11 +21,12 @@ In this menu you can find the actions related to the files
 * **Apply Metadata Changes**: acts like the "Apply Meta" button in the "Metadata Notebook Tab"
 * **Apply Image Metadata Changes**: acts like the  "Apply Img" button in the "Metadata Notebook Tab"
 * **Apply Both Image and Metadata Changes**: acts like the "Apply All" button in the "Metadata Notebook Tab"
-* **Set "title" and "tracknumber" from filename: sets the "title" and "tracknumber" metadata tags of the selected items from the filename. Gets the first 2 characters for the "tracknumber", ignores " - " and gets the rest as the "title"
+* **Set "title" and "tracknumber" from filename**: sets the "title" and "tracknumber" metadata tags of the selected items from the filename. Gets the first 2 characters for the "tracknumber", ignores " - " and gets the rest as the "title"
 * **Format "tracknumber"**: formats the "tracknumber" of the selected items. Adds left 0s padding, removes anything that's after "/", inclusive (e.g: "1/12" would end "01")
 ### Refresh Actions
 * **Refresh File View**: _F5_ acts like clicking again in the selected folder in the "Directory Browser"
-* **Refresh Directory Browser**: _Ctrl+F5_ acts like the "R" button on top of the "Directory Browser"
+* **Refresh Focused Node**: _Ctrl+F5_ acts like clicking the "R" button on top of the "Directory Browser"
+* **Refresh Full Directory Browser**: _Ctrl+Shift+F5_ acts like double clicking the "R" button on top of the "Directory Browser"
 ### Exit
 * **Exit**: _Ctrl+Esc_ exits the application
 ## Selection
@@ -55,6 +56,7 @@ Opens your default explorer and takes you to [The Git Hub page of this applicati
 
 # Info Bar
 [[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Info_Bar.png|alt=BatchPynamer-Info_Bar.png]]
+
 At the bottom of the application you can see two bars. This bars are for showing information.
 * **Items Bar**: this bar shows the number of items in the "File View" and next to it, between parenthesis, the number of selected items
 * **Last Action Bar**: this bar show information regarding warnings, errors and the last executed action
