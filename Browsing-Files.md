@@ -1,4 +1,4 @@
-In the browsing files you will see two different panels that show directories and files. You will also see on top of that a text field. An at the bottom, when in the "Rename Notebook Tab", you can see a "Filter File View".
+In the browsing files you will see two different panels that show directories and files. You will also see on top of that a text field. And at the bottom, when in the "Rename Notebook Tab", you can see a "Filter File View".
 ### Page Contents
 * [Directory Browser](#Directory-Browser)
 * [Files Browser](#Files-Browser)
