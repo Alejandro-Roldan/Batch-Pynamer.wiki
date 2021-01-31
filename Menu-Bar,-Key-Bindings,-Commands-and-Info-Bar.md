@@ -52,7 +52,9 @@ This text file can be edited manually if you so desire.
 * **Delete Selected Command**: deletes the selected command
 * **Select Command**: opens another menu next to this one with a list of the saved commands and you can select one
 ## About
-Opens your default explorer and takes you to [The Git Hub page of this application](https://github.com/Alejandro-Roldan/Batch-Pynamer)
+Opens your default explorer and takes you to:
+* **Project**: [The Git Hub page of this application](https://github.com/Alejandro-Roldan/Batch-Pynamer)
+* **Help**: This wiki
 
 # Info Bar
 [[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Info_Bar.png|alt=BatchPynamer-Info_Bar.png]]
