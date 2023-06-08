@@ -16,5 +16,5 @@ It can also edit the metadata of flac, mp3 and mp4 files. To do so you need to i
 * [[Menu Bar, Key Bindings, Commands and Info Bar]]
 
 ## Program Screenshots
-[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Rename_Screen.png|alt=BatchPynamer-Rename_Screen.png]]
-[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/master/doc/BatchPynamer-Metadata_Screen.png|alt=BatchPynamer-Metadata_Screen.png]]
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/main/doc/BatchPynamer-Rename_Screen.png|alt=BatchPynamer-Rename_Screen.png]]
+[[https://github.com/Alejandro-Roldan/Batch-Pynamer/blob/main/doc/BatchPynamer-Metadata_Screen.png|alt=BatchPynamer-Metadata_Screen.png]]
