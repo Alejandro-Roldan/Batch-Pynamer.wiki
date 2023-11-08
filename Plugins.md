@@ -25,9 +25,12 @@ To run a plugin just click the menu button for it.
 It will be applied to each selected item (unless the code does otherwise)
 
 ## Base Plugins
-* **Set "title" and "tracknumber" from filename**: sets the "title" and "tracknumber" metadata tags of the selected items from the filename. Gets the first 2 characters for the "tracknumber", ignores " - " and gets the rest as the "title"
 * **Format "tracknumber"**: formats the "tracknumber" of the selected items. Adds left 0s padding, removes anything that's after "/", inclusive (e.g: "1/12" would end "01")
-
+* **Format "date" as year**: Format metadata date to just be the year
+* **Format full "date"**: Format metadata date to have dashes between year-month-day
+* **Delete Selection**: Deletes the selection. files and empty dirs.
+* **Force Delete Selection**: Also deletes non empty dirs
+* **Select last modified 24h**: Selects the items that have been modified in the last 24 hours
 
 ## Developing Plugins
 
@@ -36,13 +39,18 @@ They Must define the `run` method. If not, a `NotImplementedError` will be raise
 
 They can also define the `selection`, `pre_hook` and `post_hook` methods.
 
-It also has a `finished_msg` and `allow_no_selection` properties.
+It also has a `short_desc`, `finished_msg` and `allow_no_selection` attributes.
+`short_desc` will be used for displaying in GUI if available (with limited chars)
+
 A `NoSelectionError` will be raised if no selection unless `allow_no_selection=True`
+When no selection and `allow_no_selection=True`: `run()` will be run once.
+Else it will run on each selection item
 
 ```python
 from batchpynamer.plugins.plugins_base import BasePlugin
 
 class MyPlugin(BasePlugin)
+    short_desc = "Name to display"
 	finished_msg = "MyPlugin finished"
     allow_no_selection = False
 
