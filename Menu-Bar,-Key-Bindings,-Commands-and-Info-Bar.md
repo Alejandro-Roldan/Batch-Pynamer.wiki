@@ -21,8 +21,6 @@ In this menu you can find the actions related to the files
 * **Apply Metadata Changes**: acts like the "Apply Meta" button in the "Metadata Notebook Tab"
 * **Apply Image Metadata Changes**: acts like the  "Apply Img" button in the "Metadata Notebook Tab"
 * **Apply Both Image and Metadata Changes**: acts like the "Apply All" button in the "Metadata Notebook Tab"
-* **Set "title" and "tracknumber" from filename**: sets the "title" and "tracknumber" metadata tags of the selected items from the filename. Gets the first 2 characters for the "tracknumber", ignores " - " and gets the rest as the "title"
-* **Format "tracknumber"**: formats the "tracknumber" of the selected items. Adds left 0s padding, removes anything that's after "/", inclusive (e.g: "1/12" would end "01")
 ### Refresh Actions
 * **Refresh File View**: _F5_ acts like clicking again in the selected folder in the "Directory Browser"
 * **Refresh Focused Node**: _Ctrl+F5_ acts like clicking the "R" button on top of the "Directory Browser"
@@ -40,7 +38,7 @@ You can also directly apply a command to the selected items without needing to l
 
 When creating a command apart from all the rename options you can also add a "Previous Step". With this you can create chains of commands if for whatever reason you can't get the result you want in just one go (you need to use some options that are executed later before). So when you directly apply the command it will then continue with the next one in the chain if it has one to do.
 
-The commands are saved in a text file in "\~/.config/batchpyname/commands.conf" in linux, "\~/AppData/Roaming/batchpynamer/command.conf" in windows and "\~/Library/Preferences/batchpynamer/commands.conf" in mac.  
+The commands are saved in a text file commands.conf inside the user config folder (`~/.config/batchpynamer/plugins/` for linux, `~/AppData/Roaming/batchpynamer/plugins/` fow windows and `~/Library/Preferences/batchpynamer/plugins/` for mac).
 This text file can be edited manually if you so desire.
 * **Save Field States to Command**: this option opens a new window with:
     * Choose a Name for the New Command: a text field for writing the name (you can only use alphanumeric characters and it must be a name not already in use)

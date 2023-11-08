@@ -1,12 +1,12 @@
 In this section we will discuss how the options of the "Rename Notebook Tab" work. The options have been grouped in different named sections that explains a bit what the group does by their common use.
 
-There are many groups of options inside the "Rename Notebook Tab", with also many options inside of each; but the important part is that you ONLY need to change the options that you want to use. In other words, **an option that you leave with the default values won't affect the final name**. And also as we said previously, those changes will only apply to the selected items.
+There are many groups of options inside the "Rename Notebook Tab", with also many options inside of each; but the important part is that you ONLY need to change the options that you want to use. In other words, **an option that you leave with the default values won't affect the final name**. And also, as we said previously, those changes will only apply to the selected items.
 
 Also **the changes will be made to the name in a specific order**, always the same: each group has a name, and next to that name is a number; that number is the order in which the changes are made, starting from 0 and up, **and only once you hit the "Rename" button.**
 
 Every group has a "R" button inside of it. This button resets the whole group to the default empty values.
 
-All the changes to the filename done by the options DO NOT affect the extension (or if the item doesn't have an extension but has a dot in the name it won't affect whatever is after the last dot). Only the "Extension" group affects the extension.
+All the changes to the filename done by the options DO NOT affect the extension. Only the "Extension" group affects the extension.
 ### Page Contents
 * [Renaming Groups](#Renaming-Groups)
     * [Renaming From File (0)](#Rename-From-File-(0))
@@ -30,7 +30,7 @@ This group will change the names of the files to follow a list given from a file
 
 This group has the following options:
 * **Filename**: the full path to the text file we want to use to change the names.
-* **Wrap**: checking this option will change from the default behaviour (once every line has been assigned to a file the rest of the selected files don't see any changes done to them from this option but sill be affected from the rest of the options) to wrapping over and once it finishes the list starts from the start again.  
+* **Wrap**: checking this option will change from the default behaviour (once every line has been assigned to a file the rest of the selected files don't see any changes done to them from this option but sill be affected from the rest of the options) to wrapping over and once it finishes the list starts from the start again.
 So for example with a text file that has "a" in the first line and "b" in the second without the wrap option checked the names will be: a, b, whatever-the-file-was-named, whatever-the-file-was-named... But with the wrap option checked: a, b, a, b...
 
 ## Regular Expressions (1)
@@ -46,15 +46,15 @@ Let's say that we have the following
 
 Item name: Program Files
 
-Match: ^([A-Z][a-z]\*) ([A-Z][a-z]\*)  
-Replace: The /2 which are used to run the /1  
+Match: ^([A-Z][a-z]\*) ([A-Z][a-z]\*)
+Replace: The /2 which are used to run the /1
 Returns: The Files which are used to run the Program
 
 What happens is the regular expression creates 2 groups made out of alphabetic characters separated by a space. Then in the replace we set a new name and have a forward slash (/) to denote the groups by number and that gets replaced returning the final name that we see.
 
 ## Name (2)
 This group has the following options:
-* **Name**: This is a dropdown menu with several options.  
+* **Name**: This is a dropdown menu with several options.
     - Keep: doesn't change the name.
     - Remove: removes the name entirely (leaves an empty name).
     - Reverse: reverses the order of the characters (e.g: "abc" would end "cba").
@@ -130,7 +130,7 @@ This group has the following options:
 * **Suffix**: add whatever we write in the text field at the end of the name
 * **Word Space**: if this is checked it will add a space before each upper case letter
 
-## Append Folder Name (8)
+## Add Folder Name (8)
 This group will append what ever folder name the file is in to the filename itself. We can select where, a separator and how many folder levels.
 
 This group has the following options:
@@ -142,7 +142,7 @@ This group has the following options:
 * **Sep.**: what separator to use between each folder level
 * **Levels**: the number of levels of folders to use.
 
-So if for example we have "/home/user/Program Files" where we can see that the name is "Program Files", and we set "Name" to "Suffix" and the separator to be "_" with 2 "Levels" the result will be "Program Files_home_user"
+So if for example we have "/home/user/Program Files" where we can see that the name is "Program Files", and we set "Name" to "Suffix" and the separator to be "\_" with 2 "Levels" the result will be "Program Files_home_user"
 
 ## Numbering (9)
 Add numbering to the name by the order in which they appear in the file view.
@@ -193,8 +193,8 @@ This button resets all the renaming groups to their defaults (like using all the
 This will directly apply the selected command to the selected items. You won't be able to preview the changes, although you will be able to undo the last command rename (but if you are applying a series of commands you will only be able to apply the last one that took effect).
 
 # Rename Using Metadata
-If you have the libraries necessary for the metadata editing you can also use the metadata to dynamically rename the files.  
-By adding "{tagname}" to the name that will be substituted with the value that item has for that tag.  
+If you have the libraries necessary for the metadata editing you can also use the metadata to dynamically rename the files.
+By adding "{tagname}" to the name that will be substituted with the value that item has for that tag.
 This can be used in any field in the "Rename Notebook Tab" as long as it ends with the "{tagname}" in the final name.
 
 For example you could select "Name (2)" to have "Name" "Fixed" and the value of that be "{tracknumber} - {title}", and that would pull the values from each item.
